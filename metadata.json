@@ -1,0 +1,5 @@
+{
+  "name": "Infinity Tales",
+  "description": "An infinite choose-your-own-adventure engine with consistent AI-generated visuals and dynamic state tracking.",
+  "requestFramePermissions": []
+}
